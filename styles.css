@@ -1,0 +1,114 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+
+:root {
+    --bg:          #eef2ff;
+    --card:        #ffffff;
+    --text:        #1e293b;
+    --muted:       #64748b;
+    --primary:     #2563eb;
+    --primary-dark:#1e40af;
+    --border:      #e2e8f0;
+    --input-bg:    #f8fafc;
+    --radius:      12px;
+    --font-head:   'Poppins', sans-serif;
+    --font-body:   'Inter', sans-serif;
+}
+
+
+.stApp {
+    background: var(--bg);
+    font-family: var(--font-body);
+    color: var(--text);
+}
+
+.block-container {
+    max-width: 720px !important;
+    padding: 3rem 1rem !important;
+}
+
+
+section.main div[data-testid="stVerticalBlock"] {
+    background: var(--card);
+    padding: 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    gap: 1.25rem !important;
+}
+
+
+h1 {
+    font-family: var(--font-head) !important;
+    font-size: 2.4rem !important;
+    color: var(--primary-dark) !important;
+    margin-bottom: 0.25rem !important;
+}
+
+h2 {
+    font-family: var(--font-head) !important;
+    font-size: 1.3rem !important;
+    color: var(--text) !important;
+}
+
+h3 {
+    font-size: 1rem !important;
+    color: var(--muted) !important;
+    margin-bottom: 1.5rem !important;
+}
+
+label {
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+    color: var(--text) !important;
+}
+
+
+.stNumberInput input {
+    background: var(--input-bg) !important;
+    border: 1.5px solid var(--border) !important;
+    border-radius: 10px !important;
+    padding: 0.7rem 0.9rem !important;
+    font-size: 1rem !important;
+    color: var(--text) !important;
+}
+
+.stNumberInput input:focus {
+    border-color: var(--primary) !important;
+    background: #ffffff !important;
+}
+
+.stNumberInput button {
+    background: var(--input-bg) !important;
+    border: none !important;
+    color: var(--primary) !important;
+}
+
+
+.stButton > button {
+    background: var(--primary) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.7rem 1.6rem !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    font-family: var(--font-head) !important;
+}
+
+.stButton > button:hover {
+    background: var(--primary-dark) !important;
+}
+
+
+.result {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    background: #eff6ff;
+    border-left: 5px solid var(--primary);
+    font-family: var(--font-head);
+    font-size: 1.1rem;
+    color: var(--text);
+    text-align: center;
+}
